@@ -10,8 +10,8 @@
 ##### Profesor: 
 Isaac Ramírez Herrera    
 ##### Estudiantes:  
-Adrián  
-Shakime  
+Carlos Adrián Araya Ramírez  
+Shakime R. Sparks  
 José Julián Camacho Hernández     
 José Fabián Mendoza Mata  
 
