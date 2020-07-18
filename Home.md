@@ -8,14 +8,14 @@
 ## Proyecto II - Spirit Tower    
 
 
-* *Profesor:*
+* *Profesor:*  
 Isaac Ramírez Herrera
 
 * *Estudiantes:*
-Carlos Adrián Araya Ramírez
-Shakime Richards Sparks
-José Julián Camacho Hernández
-José Fabián Mendoza Mata
+Carlos Adrián Araya Ramírez  
+Shakime Richards Sparks  
+José Julián Camacho Hernández  
+José Fabián Mendoza Mata  
 
 
 Julio, 2020
