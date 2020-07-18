@@ -25,7 +25,7 @@ En el proyecto esta fue empleada para el tablero del juego, donde exiten todas l
 
 Graph
 ----
-Es una estructura de datos estáticas unidimensional que agrupa, al igual que los vectores, elementos del mismo tipo y se referencia bajo un nombre o identificador común a todos estos elementos.
+Es una estructura de datos no lineal que consta de nodos y aristas. Los nodos a veces también se conocen como vértices y los bordes son líneas o arcos que conectan dos nodos en el gráfico.
 <p align="center"> 
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg">
 </p>
