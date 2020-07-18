@@ -7,9 +7,9 @@
 
 ## Proyecto II - Spirit Tower    
 
-##### Profesor: 
+* *Profesor:  *
 Isaac Ramírez Herrera    
-##### Estudiantes:  
+* * Estudiantes: * 
 Carlos Adrián Araya Ramírez  
 Shakime Richards Sparks  
 José Julián Camacho Hernández     
