@@ -41,10 +41,10 @@ La `secuencia` de ejecución:
 > 1. Tras haber realizado un ciclo de juego se cruza la población de modo que se duplica.
 > 2. Al momento del cruce se toman los números que representan las `3` características y se transforman a bits para formar los genes de los padres.
 > 3. Se toma la primera y segunda mitad de ambos padres y se recombinan para formar dos individuos.
-> 4. Luego de esto se evalua una probabilidad del `5%` de que ocurra una mutación (Se cambia un bit en los genes), así como una probabilidad del `3%` de que ocurra una inversión (se cambia una cadena de tres bits en los genes). 
-> 5. Se evalua la població según el la funci+on Fitness definida (Suma de las tres características principales)
+> 4. Luego de esto se evalua una probabilidad del `5%` de que ocurra una mutación (se cambia un bit en los genes), así como una probabilidad del `3%` de que ocurra una inversión (se cambia una cadena de tres bits en los genes). 
+> 5. Se evalua la població según el la función Fitness definida.
 > 6. La mitad menos óptima es descartada, para que así el tamaño de la población permanezca constante.
-> 7. El mejor individuo es enviado al templo.
+> 7. El mejor individuo es enviado a la lista final de población.
 > 8. El ciclo se repite.
 
 *Nota: Al ser tres espectros por nivel el algoritmo es ejecutado tres veces en cada ciclo.*
