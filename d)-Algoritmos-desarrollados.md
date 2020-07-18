@@ -12,3 +12,9 @@ El algoritmo de breadcrumbing, como su nombre lo indica, funciona con "migajas d
 
 El algortimo de backtracking es una técnica para hacer búsqueda sistemática a travás de todas las configuraciones posibles dentro de un
 espacio de búsqueda. En este proyecto, se utilizará cuando el jugador entra a una zona segura donde los enemigos no pueden entrar. Cuando esto sucede, terminan su persecución, y buscan el camino de regreso a su ruta de patrullaje por medio de backtracking.
+
+### Breadth First Search 
+Es un algoritmo para atravesar o buscar estructuras de datos de grafo. Comienza en algún nodo arbitrario y explora todos los nodos vecinos en la profundidad actual antes de pasar a los nodos en el siguiente nivel de profundidad. Este algoritmo fue utilizado por el ojo espectral para buscar al jugador, ya que funciona de forma de radar fue muy acertado su uso para esta aplicación.
+
+### Genetic Algorithm
+ 
