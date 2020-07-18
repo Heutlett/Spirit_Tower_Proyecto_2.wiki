@@ -17,4 +17,19 @@ En el proyecto esta fue empleada para una variedad de funciones de almacenamient
 
 Matrix
 -----
+Es una estructura de datos estáticas unidimensional que agrupa, al igual que los vectores, elementos del mismo tipo y se referencia bajo un nombre o identificador común a todos estos elementos.
+<p align="center"> 
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/Matriz_de_adyacencia.jpg">
+</p>
+En el proyecto esta fue empleada para el tablero del juego, donde exiten todas las entidades y a la cual se le aplican todos los algoritmos de búsqueda.
+
+Graph
+----
+Es una estructura de datos estáticas unidimensional que agrupa, al igual que los vectores, elementos del mismo tipo y se referencia bajo un nombre o identificador común a todos estos elementos.
+<p align="center"> 
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Listas_de_adyacencia.jpg">
+</p>
+En el proyecto esta fue empleada por el ojo espectral, para encontrar al jugador en los nodos dentro de su rango de visión, tomando en cuenta si su visión estaba bloqueada.
+
+
 
