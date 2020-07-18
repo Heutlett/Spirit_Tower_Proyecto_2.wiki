@@ -11,7 +11,7 @@
 Isaac Ramírez Herrera    
 ##### Estudiantes:  
 Carlos Adrián Araya Ramírez  
-Shakime R. Sparks  
+Shakime Richards Sparks  
 José Julián Camacho Hernández     
 José Fabián Mendoza Mata  
 
