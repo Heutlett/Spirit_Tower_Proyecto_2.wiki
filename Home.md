@@ -11,7 +11,7 @@
 * *Profesor:*  
 Isaac Ramírez Herrera
 
-* *Estudiantes:*
+* *Estudiantes:*  
 Carlos Adrián Araya Ramírez  
 Shakime Richards Sparks  
 José Julián Camacho Hernández  
