@@ -9,7 +9,7 @@
 
 
 ***Profesor:***  
-Isaac Ramírez Herrera
+     Isaac Ramírez Herrera
 
 ***Estudiantes:***  
 * *Carlos Adrián Araya Ramírez*  
