@@ -1,6 +1,6 @@
 Diagram
 ----
 <p align="center"> 
-<img src="https://imgur.com/o1M5lXh">
+<img src="https://i.imgur.com/o1M5lXh.png">
 </p>  
-![](https://imgur.com/o1M5lXh)
+![](https://i.imgur.com/o1M5lXh.png)
