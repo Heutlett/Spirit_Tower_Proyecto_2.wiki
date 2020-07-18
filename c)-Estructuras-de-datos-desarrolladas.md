@@ -11,7 +11,7 @@ Queue
 -----
 Es una estructura de datos, caracterizada por ser una secuencia de elementos en la que la operación de inserción push se realiza por un extremo y la operación de extracción pull por el otro. Siendo tipo FIFO, primer elemento en entrar será también el primero en salir.
 <p align="center"> 
-<img src="https://1.bp.blogspot.com/-yU24HlEAb5k/UJFLeeCJEtI/AAAAAAAAAUg/nog3KdbtCg0/s320/colas+en+c%252B%252B.png">
+<img src="https://oscarblancarteblog.com/wp-content/uploads/2014/08/colain.png">
 </p>
 En el proyecto esta fue empleada para una variedad de funciones de almacenamiento, como por ejemplo las colas de ruta para la secuencia de posiciones que debían seguir los espectros dl juego dependiendo de su estado.  
 
