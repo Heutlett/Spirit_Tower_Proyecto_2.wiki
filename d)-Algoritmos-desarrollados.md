@@ -34,9 +34,9 @@ Para la creación de la primera generación el algoritmo crea enemigos con carac
 
 Como en el juego siempre existirán exactamente `3` espectros para cada nivel, entonces se crean `3` listas de espectros que funcionarán como poblaciones, estas poblaciones nunca interaccionan entre sí (Los individuos que se reproducen pertenecen siempre a la misma población).
 
-Todo este algorítmo es manejado mediante una clase llamada **Breeder** *Criador en inglés.* Mismo que a su vez evalua la población y envía al mejor enemigo al templo.
+Todo este algorítmo es manejado mediante una clase llamada **GeneticManage**, a su vez evalúa y selecciona al mejor de una población. La clase encargada meramente de la reproduce de la población se llama **CrossBreed**.
 
-De este modo modemos decir que a grandes rasgos el algorítmo funciona en `8` pasos:
+De este modo podemos decir que a grandes rasgos el algorítmo funciona en `8` pasos:
 
 1. Tras haber realizado un ciclo de juego se cruza la población de modo que se duplica.
 2. Al momento del cruce se toman los números que representan las `3` características y se transforman a bits para formar los genes de los padres.
