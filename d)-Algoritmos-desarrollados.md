@@ -34,7 +34,7 @@ Para la creación de la primera generación el algoritmo crea enemigos con carac
 
 Como en el juego siempre existirán exactamente `3` espectros para cada nivel, entonces se crean `3` listas de espectros que funcionarán como poblaciones, estas poblaciones nunca interaccionan entre sí (Los individuos que se reproducen pertenecen siempre a la misma población).
 
-Todo este algorítmo es manejado mediante una clase llamada **GeneticManage**, a su vez evalúa y selecciona al mejor de una población. La clase encargada meramente de la reproduce de la población se llama **CrossBreed**.
+Todo este algorítmo es manejado mediante una clase llamada **GeneticManager**, a su vez evalúa y selecciona al mejor de una población. La clase encargada meramente de la reproduce de la población se llama **CrossBreed**.
 
 La `secuencia` de ejecución:
 
