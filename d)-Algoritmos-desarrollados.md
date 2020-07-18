@@ -1,3 +1,6 @@
+### Singleton
+Es un patrón de diseño de software que restringe la instanciación de una clase a una instancia "única". Esto es útil cuando se necesita exactamente un objeto para coordinar acciones en todo el sistema. En el proyecto actual se utilizó para crear una única instancia de la clase GameManager, implementándose de esta forma, todos los punteros creados apuntarían a una misma instancia.  
+
 ### A*
 
 El algoritmo A* es un algoritmo de búsqueda que puede ser empleado para el cálculo de caminos mínimos en una matriz. 
